@@ -32,12 +32,12 @@ const FooterRobot = () => {
     <div className="mt-20 flex justify-center">
       <div ref={robotRef} className="relative animate-float">
         <svg
-          width="180"
-          height="220"
-          viewBox="0 0 180 220"
+          width="280"
+          height="340"
+          viewBox="0 0 280 340"
           fill="none"
           xmlns="http://www.w3.org/2000/svg"
-          className="drop-shadow-2xl"
+          className="drop-shadow-2xl filter drop-shadow-[0_0_30px_rgba(212,175,115,0.3)]"
         >
           {/* Robot Body */}
           <rect x="45" y="75" width="90" height="110" rx="14" fill="#D4AF73" opacity="0.9" />
